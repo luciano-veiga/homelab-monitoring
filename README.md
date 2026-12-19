@@ -86,3 +86,4 @@ O MikroTik hEX S é monitorado por dois caminhos independentes, documentados em 
 - `docs/runbooks/` — troubleshooting real documentado (SNMP/MikroTik, Zabbix)
 - `etapas/` — registro de cada etapa do plano de evolução do laboratório
 - `CHANGELOG.md` — histórico cronológico de mudanças
+- [incidents/](incidents/) — incidentes controlados documentados, com MTTD/MTTR reais
