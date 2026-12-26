@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # homelab-monitoring
 
 Laboratório de observabilidade estilo NOC/ISP, rodando via Docker Compose, simulando a operação de monitoramento de uma infraestrutura real: host, rede (MikroTik via SNMP) e um segundo pilar de monitoramento (Zabbix) ao lado do Prometheus/Grafana.
