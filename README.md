@@ -53,7 +53,7 @@ O MikroTik hEX S é monitorado por dois caminhos independentes, documentados em 
 - [x] Mudança planejada real executada e documentada (realocação física)
 - [ ] Dashboard customizado no Grafana com métricas de rede (MikroTik)
 - [x] CI/CD (GitHub Actions) com validacao e smoke test automatizados
-- [ ] Exportar métricas de um dos scripts do `devops-automation-scripts` (ex: healthcheck)
+- [ ] Exportar métricas de um dos scripts do Scripts de automação (repositório ainda não publicado) (ex: healthcheck)
 
 ## Como parar e limpar
 
@@ -89,3 +89,25 @@ O MikroTik hEX S é monitorado por dois caminhos independentes, documentados em 
 - `etapas/` — registro de cada etapa do plano de evolução do laboratório
 - `CHANGELOG.md` — histórico cronológico de mudanças
 - [incidents/](incidents/) — incidentes controlados documentados, com MTTD/MTTR reais
+
+## O que este projeto prova
+
+Montagem e operação de monitoramento estilo NOC/ISP em laboratório: Prometheus, Grafana e Zabbix, com MikroTik monitorado via SNMP e troubleshooting documentado em runbooks.
+
+## Como funciona
+
+A stack sobe via Docker Compose; Prometheus coleta métricas do host e, via snmp_exporter, do MikroTik, o Grafana visualiza e o Zabbix monitora em paralelo (detalhes em "Stack" e "Monitoramento de rede" acima).
+
+## Limitações
+
+Laboratório caseiro (homelab), não ambiente de produção de provedor; credenciais padrão do Compose devem ser trocadas, como indicado na nota de segurança.
+
+## Status
+
+Em evolução, com etapas e evidências documentadas em `docs/` e `etapas/`.
+
+## Autor
+
+Feito por **Luciano Veiga** — Redes, Cloud e Segurança.
+
+*Redes inteligentes. Pessoas conectadas.*
